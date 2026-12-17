@@ -1,0 +1,6 @@
+{
+  "name": "Ritorno al Flipper 3D — DeLorean Edition",
+  "description": "Flipper 3D a tema Ritorno al Futuro con fisica sub-step realistica basata sulla DeLorean DMC-12, rampa del Flusso Canalizzatore, 88 MPH Multiball ed effetti sonori procedurali.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
